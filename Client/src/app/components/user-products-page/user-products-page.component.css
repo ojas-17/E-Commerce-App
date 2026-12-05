@@ -1,0 +1,10 @@
+.page-buttons {
+    height: 100%;
+    cursor: pointer;
+    background-color: rgb(21, 22, 30);
+    transition: 0.15s ease-in-out;
+}
+
+.page-buttons:hover {
+    background-color: rgb(44, 46, 62);
+}

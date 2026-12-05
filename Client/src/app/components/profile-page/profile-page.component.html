@@ -1,0 +1,106 @@
+<div class="w-100 d-flex flex-row justify-content-center">
+    <div class="w-75 d-flex flex-column mt-2 mb-4 gap-4">
+        <div class="w-100 d-flex flex-row justify-content-center fs-2">
+            {{firstName}} {{lastName}}
+        </div>
+
+        <div class="w-100 d-flex flex-row py-4 rounded-4" style="background-color: rgb(21, 22, 30); min-height: 70vh;">
+            <div class="w-25 fs-4 d-flex flex-column gap-2 px-4">
+                <div class="p-2 rounded-3" [style]="page === 1 ? 'cursor: pointer; background-color: rgb(41, 42, 57);' : 'cursor: pointer;' " (click)="page = 1">
+                    User Details
+                </div>
+
+                <div class="p-2 rounded-3" [style]="page === 2 ? 'cursor: pointer; background-color: rgb(41, 42, 57);' : 'cursor: pointer;' " (click)="page = 2">
+                    User Password
+                </div>
+            </div>
+            <div *ngIf="page === 1" class="w-75 d-flex flex-column border-start px-4 gap-3">
+
+                <div class="w-100 d-flex flex-column">
+                    <div class="px-3 fs-4">
+                        Update Name
+                    </div>
+
+                    <div class="w-100 d-flex flex-row">
+                        <div class="w-50 d-flex flex-column gap-1 p-3">
+                            <label class="mx-1">First Name</label>
+                            <div class="d-flex position-relative">
+                                <input type="text" [(ngModel)]="firstName" [readOnly]="!editFirstName">
+                                <div class="d-flex flex-row justify-content-center align-items-center position-absolute end-0 rounded-end-3 edit-btn" style="height: 100%; aspect-ratio: 1/1; cursor: pointer;" (click)="editFirstName = !editFirstName">
+                                    <i [class]="editFirstName ? 'fas fa-check fs-4' : 'fas fa-pen fs-5' " ></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="w-50 d-flex flex-column gap-1 p-3">
+                            <label class="mx-1">Last Name</label>
+                            <div class="d-flex position-relative">
+                                <input type="text" [(ngModel)]="lastName" [readOnly]="!editLastName">
+                                <div class="d-flex flex-row justify-content-center align-items-center position-absolute end-0 rounded-end-3 edit-btn" style="height: 100%; aspect-ratio: 1/1; cursor: pointer;" (click)="editLastName = !editLastName">
+                                    <i [class]="editLastName ? 'fas fa-check fs-4' : 'fas fa-pen fs-5' " ></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="w-50 d-flex flex-column gap-1">
+                    <div class="fs-4 px-3">
+                        Update Username
+                    </div>
+                    <div class="w-100 d-flex flex-column gap-1 p-3">
+                        <label class="mx-1">Username</label>
+                        <div class="d-flex position-relative">
+                            <input type="text" [(ngModel)]="userName" [readOnly]="!editUserName">
+                            <div class="d-flex flex-row justify-content-center align-items-center position-absolute end-0 rounded-end-3 edit-btn" style="height: 100%; aspect-ratio: 1/1; cursor: pointer;" (click)="editUserName = !editUserName">
+                                <i [class]="editUserName ? 'fas fa-check fs-4' : 'fas fa-pen fs-5' " ></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="w-50 d-flex flex-column gap-1">
+                    <div class="fs-4 px-3">
+                        Update Email
+                    </div>
+                    <div class="w-100 d-flex flex-column gap-1 p-3">
+                        <label class="mx-1">Email</label>
+                        <div class="d-flex position-relative">
+                            <input type="text" [(ngModel)]="email" [readOnly]="!editEmail">
+                            <div class="d-flex flex-row justify-content-center align-items-center position-absolute end-0 rounded-end-3 edit-btn" style="height: 100%; aspect-ratio: 1/1; cursor: pointer;" (click)="editEmail = !editEmail">
+                                <i [class]="editEmail ? 'fas fa-check fs-4' : 'fas fa-pen fs-5' " ></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="d-flex justify-content-center">
+                    <button (click)="handleUpdateUser()" class="btn btn-primary">Save</button>
+                </div>
+            </div>
+
+            <div *ngIf="page === 2"
+                class="w-75 d-flex flex-column justify-content-start align-items-center border-start px-4">
+                <div class="w-100 d-flex flex-column justify-content-evenly align-items-center">
+                    <div class="fs-4 py-3">
+                        Update Password
+                    </div>
+
+                    <div class="w-50 d-flex flex-column gap-1 p-3">
+                        <label class="mx-1">Current Password</label>
+                        <input type="text">
+                    </div>
+
+                    <div class="w-50 d-flex flex-column gap-1 p-3">
+                        <label class="mx-1">New Password</label>
+                        <input type="text">
+                    </div>
+
+                    <div class="w-50 d-flex flex-column gap-1 p-3">
+                        <label class="mx-1">Confirm New Password</label>
+                        <input type="text">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

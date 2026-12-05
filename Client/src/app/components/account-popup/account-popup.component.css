@@ -1,0 +1,8 @@
+.bg-colour{
+    /* background-color: gray; */
+    background-color: rgb(49, 50, 66);
+}
+
+.bg-colour:hover{
+    background-color: rgb(39, 40, 54);
+}

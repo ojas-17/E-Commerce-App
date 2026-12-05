@@ -1,0 +1,7 @@
+.myContainer {
+    min-height: 70vh;
+}
+
+.border-class {
+    border: 4px solid rgb(16, 17, 23);
+}

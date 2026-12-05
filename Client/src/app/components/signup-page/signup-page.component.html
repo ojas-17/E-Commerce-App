@@ -1,0 +1,50 @@
+<div class="w-100 py-5 d-flex justify-content-center align-items-center myContainer">
+    <div class="py-5 d-flex flex-column gap-4 align-items-center rounded-5 signup-component" style="width: 40%;">
+        <div>
+            <h2>Sign Up</h2>
+        </div>
+        <div class="w-75 d-flex flex-column gap-1">
+            <label for="">Enter Username</label>
+            <input [(ngModel)]="userName" type="text" placeholder="Username">
+        </div>
+        <div class="w-75 d-flex flex-row gap-3">
+            <div class="w-50 d-flex flex-column gap-1">
+                <label for="">Enter First Name</label>
+                <input [(ngModel)]="firstName" type="text" placeholder="First Name">
+            </div>
+            <div class="w-50 d-flex flex-column gap-1">
+                <label for="">Enter Last Name</label>
+                <input [(ngModel)]="lastName" type="text" placeholder="Last Name">
+            </div>
+        </div>
+        <div class="w-75 d-flex flex-column gap-1">
+            <label for="">Enter Email</label>
+            <input [(ngModel)]="email" type="text" placeholder="Email">
+        </div>
+        <div class="w-75 d-flex flex-column gap-1">
+            <label for="">Enter Password</label>
+            <div class="position-relative d-flex flex-row align-items-center">
+                <input [(ngModel)]="password" [type]="showPassword1 ? 'text' : 'password'" placeholder="Password">
+                <div class="position-absolute" style="right: 20px; transform: translateX(50%); cursor: pointer;" (click)="toggleShowPassword1()" >
+                    <i [ngClass]="showPassword1 ? 'fas fa-eye' : 'fas fa-eye-slash' " style="color: #237bff;" ></i>
+                </div>
+            </div>
+        </div>
+        <div class="w-75 d-flex flex-column gap-1">
+            <label for="">Confirm Password</label>
+            <div class="position-relative d-flex flex-row align-items-center">
+                <input [(ngModel)]="confirmPassword" [type]="showPassword2 ? 'text' : 'password'" placeholder="Confirm Password">
+                <div class="position-absolute" style="right: 20px; transform: translateX(50%); cursor: pointer;" (click)="toggleShowPassword2()" >
+                    <i [ngClass]="showPassword2 ? 'fas fa-eye' : 'fas fa-eye-slash' " style="color: #237bff;" ></i>
+                </div>
+            </div>
+        </div>
+        <div class="d-flex flex-column mt-4 gap-2">
+            <div class="d-flex justify-content-center">
+                <button (click)="signup()" class="btn btn-primary">Sign Up</button>
+            </div>
+            <span>Already have an account? <span class="cursor-pointer text-primary text-decoration-underline"
+                    routerLink="/login">Login here</span></span>
+        </div>
+    </div>
+</div>
