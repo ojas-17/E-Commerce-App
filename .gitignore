@@ -232,6 +232,7 @@ _pkginfo.txt
 # Others
 ClientBin/
 /Client/public/config.json
+/E-Commerce-App/appsettings.json
 ~$*
 *~
 *.dbmdl
