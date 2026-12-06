@@ -23,7 +23,6 @@
     "@ngrx/store": "^19.1.0",
     "@ngrx/store-devtools": "^19.1.0",
     "bootstrap": "^5.3.5",
-    "country-region-city-selector": "^1.5.5",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0",
     "zone.js": "~0.15.0"
