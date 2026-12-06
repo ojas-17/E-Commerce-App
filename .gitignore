@@ -231,6 +231,7 @@ _pkginfo.txt
 
 # Others
 ClientBin/
+/Client/public/config.json
 ~$*
 *~
 *.dbmdl

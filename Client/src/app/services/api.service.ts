@@ -3,12 +3,14 @@ import { Injectable } from '@angular/core';
 import { Observable } from 'rxjs';
 import { User } from '../../models/user.model';
 import { Store } from '@ngrx/store';
+import { RUNTIME_CONFIG } from '../runtime-config';
+import { inject } from '@angular/core';
 
 @Injectable({
   providedIn: 'root'
 })
 export class ApiService {
-  private baseUrl = 'https://localhost:7169/api';
+  private baseUrl = inject(RUNTIME_CONFIG).apiBaseUrl;
   private access_token = "";
 
   constructor(private http:HttpClient, private store:Store<{Token:string}>) {
